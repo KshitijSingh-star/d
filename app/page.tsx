@@ -44,7 +44,9 @@ export default function VisitorPage() {
 
       <div className="mt-10 flex items-center justify-center gap-2 text-xs text-slate-400 glass-panel px-4 py-2 rounded-full border border-white/5">
         <Heart className="w-3.5 h-3.5 text-pink-500 fill-pink-500 animate-pulse" />
-        <span>Thank you for supporting independent content creators!</span>
+        <p>Thank you for supporting independent content creators!
+          Please Note : Donation amount is non refundable. Thank you for your understanding
+        </p>
       </div>
     </div>
   );
