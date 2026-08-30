@@ -165,6 +165,11 @@ export const DonationForm = () => {
           </>
         )}
       </button>
+      
+         <p className="text-[11px] text-slate-500 text-center leading-relaxed">
+            Please note : Donations are non-refundable. Thank you for your understanding and support.
+           </p>
+      
     </form>
   );
 };
