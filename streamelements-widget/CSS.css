@@ -1,0 +1,105 @@
+:root {
+  --accent: #6366f1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.donation-alert {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(24px) scale(0.96);
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.donation-alert.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.donation-card {
+  position: relative;
+  max-width: 560px;
+  min-width: 320px;
+  padding: 20px 26px;
+  border-radius: 20px;
+  background: rgba(9, 13, 22, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.03);
+  overflow: hidden;
+}
+
+.donation-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  border-radius: 22px;
+  background: linear-gradient(120deg, var(--accent), #a855f7, #ec4899);
+  opacity: 0.55;
+  filter: blur(10px);
+}
+
+.donation-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.spark-icon {
+  width: 14px;
+  height: 14px;
+  color: #facc15;
+  flex-shrink: 0;
+}
+
+.donation-top-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.donation-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.donation-amount {
+  font-size: 18px;
+  font-weight: 800;
+  color: #34d399;
+  white-space: nowrap;
+}
+
+.donation-message {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #e2e8f0;
+  font-weight: 500;
+  word-break: break-word;
+}

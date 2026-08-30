@@ -1,0 +1,45 @@
+{
+  "widgetName": {
+    "type": "hidden",
+    "value": "KshitijGammer \u2013 Latest Message"
+  },
+  "apiUrl": {
+    "type": "text",
+    "label": "Latest-message API URL",
+    "value": "https://donation-rho-dun.vercel.app/api/overlay/latest"
+  },
+  "pollInterval": {
+    "type": "number",
+    "label": "Check for new messages every (seconds)",
+    "value": 5,
+    "min": 2,
+    "max": 60,
+    "step": 1
+  },
+  "displayDuration": {
+    "type": "number",
+    "label": "Show each message for (seconds)",
+    "value": 10,
+    "min": 3,
+    "max": 60,
+    "step": 1
+  },
+  "maxMessageLength": {
+    "type": "number",
+    "label": "Max message length shown (characters)",
+    "value": 220,
+    "min": 50,
+    "max": 500,
+    "step": 10
+  },
+  "showAmount": {
+    "type": "checkbox",
+    "label": "Show donation amount",
+    "value": true
+  },
+  "accentColor": {
+    "type": "colorpicker",
+    "label": "Accent color",
+    "value": "#6366f1"
+  }
+}
